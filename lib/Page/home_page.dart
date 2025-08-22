@@ -11,7 +11,13 @@ class HomePage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text("Home")),
       body: Center(
-        child: Text("Access Token: $token"),
+        child:
+        Column(
+          children: [
+            Text("Hi I am Parvej"),
+            Text("Access Token: $token"),
+          ],
+        ),
       ),
     );
   }
